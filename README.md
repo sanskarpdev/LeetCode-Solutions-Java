@@ -10,4 +10,8 @@ SOLVE DSA!!!!!!
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sanskarpdev/LeetCode-Solutions-Java/tree/master/0001-two-sum) |
+## Linked List
+|  |
+| ------- |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/sanskarpdev/LeetCode-Solutions-Java/tree/master/0083-remove-duplicates-from-sorted-list) |
 <!---LeetCode Topics End-->
