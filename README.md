@@ -6,6 +6,7 @@ SOLVE DSA!!!!!!
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sanskarpdev/LeetCode-Solutions-Java/tree/master/0001-two-sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/sanskarpdev/LeetCode-Solutions-Java/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sanskarpdev/LeetCode-Solutions-Java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Hash Table
 |  |
@@ -18,6 +19,7 @@ SOLVE DSA!!!!!!
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/sanskarpdev/LeetCode-Solutions-Java/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sanskarpdev/LeetCode-Solutions-Java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Binary Search
 |  |
