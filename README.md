@@ -8,6 +8,7 @@ SOLVE DSA!!!!!!
 | [0001-two-sum](https://github.com/sanskarpdev/LeetCode-Solutions-Java/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sanskarpdev/LeetCode-Solutions-Java/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sanskarpdev/LeetCode-Solutions-Java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0977-squares-of-a-sorted-array](https://github.com/sanskarpdev/LeetCode-Solutions-Java/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -21,8 +22,13 @@ SOLVE DSA!!!!!!
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sanskarpdev/LeetCode-Solutions-Java/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sanskarpdev/LeetCode-Solutions-Java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0977-squares-of-a-sorted-array](https://github.com/sanskarpdev/LeetCode-Solutions-Java/tree/master/0977-squares-of-a-sorted-array) |
 ## Binary Search
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sanskarpdev/LeetCode-Solutions-Java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+## Sorting
+|  |
+| ------- |
+| [0977-squares-of-a-sorted-array](https://github.com/sanskarpdev/LeetCode-Solutions-Java/tree/master/0977-squares-of-a-sorted-array) |
 <!---LeetCode Topics End-->
