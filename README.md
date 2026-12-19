@@ -9,6 +9,7 @@ SOLVE DSA!!!!!!
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sanskarpdev/LeetCode-Solutions-Java/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sanskarpdev/LeetCode-Solutions-Java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0977-squares-of-a-sorted-array](https://github.com/sanskarpdev/LeetCode-Solutions-Java/tree/master/0977-squares-of-a-sorted-array) |
+| [1051-height-checker](https://github.com/sanskarpdev/LeetCode-Solutions-Java/tree/master/1051-height-checker) |
 ## Hash Table
 |  |
 | ------- |
@@ -31,4 +32,13 @@ SOLVE DSA!!!!!!
 |  |
 | ------- |
 | [0977-squares-of-a-sorted-array](https://github.com/sanskarpdev/LeetCode-Solutions-Java/tree/master/0977-squares-of-a-sorted-array) |
+| [1051-height-checker](https://github.com/sanskarpdev/LeetCode-Solutions-Java/tree/master/1051-height-checker) |
+## Counting Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/sanskarpdev/LeetCode-Solutions-Java/tree/master/1051-height-checker) |
+## Bubble Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/sanskarpdev/LeetCode-Solutions-Java/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
